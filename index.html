@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>SAM RED V3 | Ultimate Game Center</title>
+<style>
+:root{--red:#ff202b;--red2:#a90012;--bg:#0d0d0f;--panel:#1b1b20;--panel2:#24242a;--line:#393940;--muted:#b9b9c2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#291014 0,#0d0d0f 42%);color:#fff;font-family:Tahoma,Arial,sans-serif}
+button,input,textarea,select{font:inherit}
+header{padding:30px 16px 22px;text-align:center;background:linear-gradient(135deg,#171719,#27080d 65%,#111);border-bottom:3px solid var(--red)}
+.logo{font-size:clamp(34px,8vw,54px);font-weight:900;color:var(--red);letter-spacing:2px;text-shadow:0 0 22px #ff202b55}
+.tagline{color:#ddd;margin:12px 0 0}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;background:#17171bee;border-bottom:1px solid #3b2024;backdrop-filter:blur(10px)}
+nav a{color:#eee;text-decoration:none;padding:10px 13px;border-radius:9px}
+nav a:hover{background:#3a1117;color:#fff}
+.wrap{width:min(1100px,94%);margin:auto}
+.hero{margin:25px auto;padding:35px 20px;text-align:center;border:1px solid #64212a;border-radius:22px;background:linear-gradient(120deg,#241014,#17171b 60%,#300d14);box-shadow:0 12px 40px #0008}
+.hero h1{font-size:clamp(25px,6vw,42px);color:#ff424b;margin:0 0 15px}
+.hero p{color:#ddd;line-height:2}
+.btn{display:inline-block;border:0;border-radius:10px;background:linear-gradient(135deg,#ff2732,#b50016);color:white;padding:13px 20px;text-decoration:none;cursor:pointer;margin:5px}
+.btn:hover{filter:brightness(1.13)}
+.btn.secondary{background:#33343b;border:1px solid #555}
+section{padding:25px 0}
+.section-title{text-align:center;color:#ff424b;font-size:26px;margin:12px 0 22px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:15px auto}
+.field{background:#24242a;color:white;border:1px solid #4a4a52;border-radius:10px;padding:13px;width:min(100%,420px)}
+select.field{width:auto;min-width:150px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0 20px}
+.chip{background:#25252b;color:#eee;border:1px solid #45454d;border-radius:30px;padding:9px 14px;cursor:pointer}
+.chip.active,.chip:hover{background:#8d101b;border-color:#ff303b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:linear-gradient(150deg,#222228,#17171b);border:1px solid #3d3d45;border-radius:16px;padding:16px;box-shadow:0 8px 25px #0004}
+.game-cover{width:100%;height:155px;object-fit:cover;border-radius:11px;background:#303038;border:1px solid #444}
+.cover-placeholder{height:155px;border-radius:11px;background:linear-gradient(135deg,#3b1119,#17171b);display:grid;place-items:center;font-size:42px}
+.card h3{color:#ff5159;margin:13px 0 8px}
+.meta{color:var(--muted);font-size:13px;line-height:1.9}
+.description{color:#ddd;line-height:1.8;min-height:48px}
+.actions{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.actions .btn{flex:1;text-align:center;min-width:105px}
+.empty{text-align:center;color:#bbb;padding:28px;border:1px dashed #555;border-radius:14px}
+.panel{max-width:700px;margin:15px auto}
+.panel h3{color:#ff525b}
+label{display:block;color:#ddd;margin:12px 0 6px}
+input[type=file]{width:100%;color:#ddd;padding:10px;background:#24242a;border:1px solid #45454d;border-radius:9px}
+textarea.field{min-height:90px;resize:vertical}
+.notice{color:#ffd4d6;background:#35151a;border:1px solid #72242d;padding:12px;border-radius:10px;line-height:1.8;font-size:13px}
+.hidden{display:none!important}
+.comment{margin:10px auto;max-width:700px}
+footer{text-align:center;background:#17171b;padding:28px;color:#aaa;border-top:1px solid #3b2024}
+small{color:#aaa}
+@media(min-width:700px){.hero{padding:55px 25px}.game-cover,.cover-placeholder{height:175px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🐉 SAM RED</div>
+  <div class="tagline">V3 · ULTIMATE GAME CENTER</div>
+  <p>مرکز بازی‌های اختصاصی؛ جست‌وجو کن، انتخاب کن و دانلود کن!</p>
+</header>
+<nav>
+  <a href="#home">خانه</a><a href="#store">فروشگاه بازی</a><a href="#profile">پروفایل</a><a href="#comments">نظرات</a><a href="#admin">مدیریت</a>
+</nav>
+
+<main class="wrap">
+<section id="home">
+  <div class="hero">
+    <h1>به دنیای SAM RED خوش آمدی!</h1>
+    <p>بازی‌های منتخب خودت را پیدا کن؛ تجربه‌های تازه در دنیای اژدهای قرمز منتظر تو هستند.</p>
+    <a class="btn" href="#store">🎮 ورود به فروشگاه بازی‌ها</a>
+  </div>
+</section>
+
+<section id="store">
+  <h2 class="section-title">🔥 فروشگاه بازی‌های SAM RED</h2>
+  <div class="toolbar">
+    <input id="searchInput" class="field" placeholder="🔍 جست‌وجوی نام بازی..." oninput="renderGames()">
+    <select id="sortSelect" class="field" onchange="renderGames()">
+      <option value="new">جدیدترین</option><option value="rating">بالاترین امتیاز</option><option value="name">نام بازی</option>
+    </select>
+  </div>
+  <div class="chips" id="categoryChips"></div>
+  <div id="gameList" class="grid"></div>
+</section>
+
+<section id="profile">
+  <h2 class="section-title">👤 پروفایل بازیکن</h2>
+  <div class="card panel">
+    <p id="profileStatus">هنوز وارد حساب نشده‌ای.</p>
+    <input id="username" class="field" placeholder="نام نمایشی شما">
+    <button class="btn" onclick="loginUser()">ثبت نام / ورود نمایشی</button>
+    <button class="btn secondary" onclick="logoutUser()">خروج</button>
+    <p><small>این پروفایل در همین مرورگر ذخیره می‌شود و هنوز حساب آنلاین واقعی نیست.</small></p>
+  </div>
+</section>
+
+<section id="comments">
+  <h2 class="section-title">💬 نظرات کاربران</h2>
+  <div class="card panel">
+    <input id="commentName" class="field" placeholder="نام شما">
+    <textarea id="commentText" class="field" placeholder="نظرت را بنویس..."></textarea>
+    <button class="btn" onclick="sendComment()">ارسال نظر</button>
+  </div>
+  <div id="commentList"></div>
+</section>
+
+<section id="admin">
+  <h2 class="section-title">🛠 پنل مدیریت SAM RED</h2>
+  <div class="card panel" id="adminLoginBox">
+    <p>ورود مدیر</p>
+    <input id="adminPassword" class="field" type="password" placeholder="رمز مدیریت آزمایشی">
+    <button class="btn" onclick="adminLogin()">ورود به مدیریت</button>
+    <p class="notice">رمز پیش‌فرض نسخه آزمایشی: 1234 — قبل از انتشار عمومی باید احراز هویت امن سمت سرور جایگزین شود.</p>
+  </div>
+
+  <div id="adminPanel" class="hidden">
+    <div class="card panel">
+      <h3>➕ افزودن بازی به فروشگاه</h3>
+      <label for="gameName">نام بازی</label><input id="gameName" class="field" placeholder="مثلاً SAM RED FOOTBALL">
+      <label for="gameVersion">نسخه</label><input id="gameVersion" class="field" placeholder="مثلاً 1.0">
+      <label for="gameCategory">دسته‌بندی</label>
+      <select id="gameCategory" class="field">
+        <option>همه</option><option>فوتبال</option><option>اکشن</option><option>شبیه‌سازی</option><option>ماجراجویی</option><option>متفرقه</option>
+      </select>
+      <label for="gameSize">حجم بازی (اختیاری)</label><input id="gameSize" class="field" placeholder="مثلاً 250 MB">
+      <label for="gameDescription">توضیحات</label><textarea id="gameDescription" class="field" placeholder="درباره بازی بنویس..."></textarea>
+      <label for="gameImage">تصویر بازی (اختیاری)</label><input id="gameImage" type="file" accept="image/*"><small id="imageFileStatus" class="notice">هنوز تصویری انتخاب نشده</small>
+      <label for="gameAPK">فایل نصب اندروید APK</label><input id="gameAPK" type="file" accept=".apk,application/vnd.android.package-archive"><small id="apkFileStatus" class="notice">هنوز فایل APK انتخاب نشده</small>
+      <button id="addGameButton" class="btn" type="button" onclick="addGame(event)">📤 ثبت و افزودن بازی</button><p id="uploadStatus" class="notice" role="status">برای افزودن بازی، اطلاعات و فایل APK را انتخاب کن.</p>
+    </div>
+    <div class="card panel">
+      <h3>📋 مدیریت بازی‌ها</h3><div id="manageGames"></div>
+    </div>
+    <div class="panel"><button class="btn secondary" onclick="adminLogout()">خروج از مدیریت</button></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h3>SAM RED 🐉 © 2026</h3>
+  <p>بازی کن، کشف کن و لذت ببر!</p>
+  <small>نسخه ۳ · Ultimate Game Center</small>
+</footer>
+
+<script>
+const ADMIN_PASSWORD = "1234"; // فقط برای نمونه محلی؛ برای سایت عمومی امن نیست.
+const CATEGORIES = ["همه","فوتبال","اکشن","شبیه‌سازی","ماجراجویی","متفرقه"];
+let selectedCategory = "همه";
+let games = JSON.parse(localStorage.getItem("sr_games") || "[]");
+let comments = JSON.parse(localStorage.getItem("sr_comments") || "[]");
+let db;
+
+function openDB(){
+  return new Promise((resolve,reject)=>{
+    const req=indexedDB.open("SAM_RED_DATABASE",1);
+    req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains("files"))d.createObjectStore("files",{keyPath:"id"});};
+    req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+  });
+}
+function storeFile(id,blob){
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction("files","readwrite");tx.objectStore("files").put({id,blob});
+    tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);
+  });
+}
+function readFile(id){
+  return new Promise((resolve,reject)=>{
+    if(!id)return resolve(null);
+    const tx=db.transaction("files","readonly");const req=tx.objectStore("files").get(id);
+    req.onsuccess=()=>resolve(req.result?.blob||null);req.onerror=()=>reject(req.error);
+  });
+}
+function removeFile(id){
+  if(!id)return Promise.resolve();
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction("files","readwrite");tx.objectStore("files").delete(id);
+    tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);
+  });
+}
+function saveGames(){localStorage.setItem("sr_games",JSON.stringify(games));}
+function makeButton(text,fn,secondary=false){
+  const b=document.createElement("button");b.className="btn"+(secondary?" secondary":"");b.textContent=text;b.onclick=fn;return b;
+}
+function renderCategories(){
+  const box=document.getElementById("categoryChips");box.innerHTML="";
+  CATEGORIES.forEach(cat=>{
+    const b=document.createElement("button");b.className="chip"+(selectedCategory===cat?" active":"");
+    b.textContent=cat;b.onclick=()=>{selectedCategory=cat;renderCategories();renderGames();};box.appendChild(b);
+  });
+}
+async function renderGames(){
+  const box=document.getElementById("gameList");box.innerHTML="";
+  const query=(document.getElementById("searchInput")?.value||"").trim().toLowerCase();
+  const sort=document.getElementById("sortSelect")?.value||"new";
+  let list=games.filter(g=>(selectedCategory==="همه"||g.category===selectedCategory)&&
+    (String(g.name||"").toLowerCase().includes(query)||String(g.description||"").toLowerCase().includes(query)));
+  if(sort==="rating")list.sort((a,b)=>(b.rating||0)-(a.rating||0));
+  if(sort==="name")list.sort((a,b)=>String(a.name).localeCompare(String(b.name),"fa"));
+  if(!list.length){box.innerHTML='<div class="empty" style="grid-column:1/-1">هنوز بازی‌ای در این دسته ثبت نشده. به‌زودی بازی‌های SAM RED اینجا قرار می‌گیرند! 🐉</div>';return;}
+  for(const game of list){
+    const card=document.createElement("article");card.className="card";
+    const image=await readFile(game.imageId);
+    if(image){const img=document.createElement("img");img.className="game-cover";img.alt="تصویر "+game.name;img.src=URL.createObjectURL(image);card.appendChild(img);}
+    else{const ph=document.createElement("div");ph.className="cover-placeholder";ph.textContent="🐉";card.appendChild(ph);}
+    const title=document.createElement("h3");title.textContent=game.name||"بازی بدون نام";
+    const meta=document.createElement("div");meta.className="meta";meta.textContent=`دسته: ${game.category||"متفرقه"} · نسخه: ${game.version||"1.0"} · حجم: ${game.size||"نامشخص"}`;
+    const desc=document.createElement("p");desc.className="description";desc.textContent=game.description||"توضیحی ثبت نشده است.";
+    const rating=document.createElement("p");rating.className="meta";rating.textContent=`⭐ امتیاز ثبت‌شده: ${game.rating||0}/5`;
+    card.append(title,meta,desc,rating);
+    const actions=document.createElement("div");actions.className="actions";
+    if(game.apkId){
+      const download=document.createElement("button");download.className="btn";download.textContent="⬇ دانلود APK";
+      download.onclick=async()=>{const blob=await readFile(game.apkId);if(!blob){alert("فایل APK پیدا نشد.");return;}const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=(game.name||"SAM-RED").replace(/[\\/:*?"<>|]/g,"-")+".apk";a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);};
+      actions.appendChild(download);
+    }else{const unavailable=document.createElement("small");unavailable.textContent="فایل دانلود هنوز اضافه نشده";actions.appendChild(unavailable);}
+    actions.appendChild(makeButton("⭐ امتیاز",()=>rateGame(game.id),true));
+    card.appendChild(actions);box.appendChild(card);
+  }
+}
+function showFileStatus(){
+  const image=document.getElementById("gameImage").files[0];
+  const apk=document.getElementById("gameAPK").files[0];
+  document.getElementById("imageFileStatus").textContent=image
+    ? `تصویر انتخاب شد: ${image.name}` : "هنوز تصویری انتخاب نشده";
+  document.getElementById("apkFileStatus").textContent=apk
+    ? `فایل انتخاب شد: ${apk.name} · ${(apk.size/1024/1024).toFixed(1)} MB`
+    : "هنوز فایل APK انتخاب نشده";
+}
+async function addGame(event){
+  if(event) event.preventDefault();
+  const button=document.getElementById("addGameButton");
+  const status=document.getElementById("uploadStatus");
+  if(button.disabled)return;
+  const name=document.getElementById("gameName").value.trim();
+  const image=document.getElementById("gameImage").files[0];
+  const apk=document.getElementById("gameAPK").files[0];
+  if(!name){alert("اول نام بازی را وارد کن.");document.getElementById("gameName").focus();return;}
+  if(!apk){alert("اول روی انتخاب فایل APK بزن و فایل بازی را انتخاب کن.");document.getElementById("gameAPK").click();return;}
+  if(!apk.name.toLowerCase().endsWith(".apk")){alert("فقط فایل با پسوند APK قابل قبول است.");return;}
+  if(apk.size===0){alert("فایل انتخاب‌شده خالی است.");return;}
+  const id=Date.now();
+  const game={id,name,version:document.getElementById("gameVersion").value.trim()||"1.0",
+    category:document.getElementById("gameCategory").value,size:document.getElementById("gameSize").value.trim(),
+    description:document.getElementById("gameDescription").value.trim(),imageId:image?id+"_image":null,
+    apkId:id+"_apk",rating:0};
+  button.disabled=true;
+  button.textContent="در حال ذخیره...";
+  status.textContent="در حال ذخیره فایل در حافظه همین مرورگر…";
+  try{
+    if(!db) db=await openDB();
+    if(image) await storeFile(game.imageId,image);
+    await storeFile(game.apkId,apk);
+    games.unshift(game);saveGames();
+    await renderGames();renderManage();
+    ["gameName","gameVersion","gameSize","gameDescription","gameImage","gameAPK"].forEach(x=>document.getElementById(x).value="");
+    showFileStatus();
+    status.textContent="بازی به فهرست همین مرورگر اضافه شد. هنوز روی سرور عمومی آپلود نشده است.";
+    alert("بازی اضافه شد! فعلاً فقط در همین مرورگر دیده می‌شود.");
+  }catch(e){
+    console.error(e);
+    status.textContent="ذخیره انجام نشد؛ ممکن است پیش‌نمایش Acode یا مرورگر اجازه ذخیره فایل بزرگ را ندهد. فایل را در Chrome باز کن و دوباره امتحان کن.";
+    alert("ذخیره فایل انجام نشد. سایت را در Chrome باز کن؛ فضای خالی گوشی را هم بررسی کن.");
+  }finally{
+    button.disabled=false;
+    button.textContent="📤 ثبت و افزودن بازی";
+  }
+}
+
+function adminLogin(){
+  if(document.getElementById("adminPassword").value===ADMIN_PASSWORD){
+    document.getElementById("adminLoginBox").classList.add("hidden");
+    document.getElementById("adminPanel").classList.remove("hidden");renderManage();
+  }else alert("رمز اشتباه است.");
+}
+function adminLogout(){document.getElementById("adminPanel").classList.add("hidden");document.getElementById("adminLoginBox").classList.remove("hidden");}
+function renderManage(){
+  const box=document.getElementById("manageGames");box.innerHTML="";
+  if(!games.length){box.textContent="هنوز بازی‌ای ثبت نشده.";return;}
+  games.forEach(g=>{
+    const row=document.createElement("div");row.className="card";
+    const p=document.createElement("p");p.textContent=g.name+" · نسخه "+(g.version||"1.0");
+    row.appendChild(p);row.appendChild(makeButton("حذف بازی",()=>deleteGame(g.id),true));box.appendChild(row);
+  });
+}
+async function deleteGame(id){
+  if(!confirm("این بازی از فهرست همین مرورگر حذف شود؟"))return;
+  const g=games.find(x=>x.id===id);if(g){await removeFile(g.imageId);await removeFile(g.apkId);}
+  games=games.filter(x=>x.id!==id);saveGames();renderGames();renderManage();
+}
+function rateGame(id){
+  const score=Number(prompt("امتیاز از ۱ تا ۵؟"));
+  if(!Number.isInteger(score)||score<1||score>5){alert("یک عدد بین ۱ تا ۵ وارد کن.");return;}
+  const g=games.find(x=>x.id===id);if(g){g.rating=score;saveGames();renderGames();}
+}
+function loginUser(){
+  const name=document.getElementById("username").value.trim();if(!name){alert("نام نمایشی را وارد کن.");return;}
+  localStorage.setItem("sr_user",name);showProfile();
+}
+function logoutUser(){localStorage.removeItem("sr_user");showProfile();}
+function showProfile(){
+  const user=localStorage.getItem("sr_user");document.getElementById("profileStatus").textContent=user?`خوش آمدی ${user}!`:"هنوز وارد حساب نشده‌ای.";
+}
+function sendComment(){
+  const name=document.getElementById("commentName").value.trim(),text=document.getElementById("commentText").value.trim();
+  if(!name||!text){alert("نام و نظر را وارد کن.");return;}
+  comments.unshift({name,text,date:new Date().toLocaleDateString("fa-IR")});
+  localStorage.setItem("sr_comments",JSON.stringify(comments));document.getElementById("commentText").value="";showComments();
+}
+function showComments(){
+  const box=document.getElementById("commentList");box.innerHTML="";
+  comments.forEach(c=>{const div=document.createElement("div");div.className="card comment";
+    const name=document.createElement("strong");name.textContent=c.name;
+    const msg=document.createElement("p");msg.textContent=c.text;
+    const date=document.createElement("small");date.textContent=c.date||"";
+    div.append(name,msg,date);box.appendChild(div);
+  });
+}
+async function start(){
+  document.getElementById("gameImage").addEventListener("change",showFileStatus);
+  document.getElementById("gameAPK").addEventListener("change",showFileStatus);
+  try{db=await openDB();renderCategories();await renderGames();showComments();showProfile();}
+  catch(e){alert("مرورگر اجازه ذخیره‌سازی فایل‌ها را نداد. سایت را در مرورگر اصلی باز کن.");}
+}
+start();
+</script>
+</body>
+</html>
